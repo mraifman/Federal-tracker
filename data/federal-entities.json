@@ -1,6 +1,6 @@
 {
   "source": "https://www.federalregister.gov/api/v1/agencies.json",
-  "retrieved_at_utc": "2026-12-03T15:06:29.157185+00:00",
+  "retrieved_at_utc": "2026-12-04T20:55:35.555971+00:00",
   "count": 473,
   "coverage": "Federal Register agency directory, including historical entities and subagencies. This is not a complete current federal organizational census. Directory inclusion does not establish operating status, termination, or funding coverage. Parent relationships are reproduced from the source; names are not automatically matched to USAspending.",
   "entities": [
