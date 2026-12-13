@@ -1,6 +1,6 @@
 {
   "source": "https://api.usaspending.gov/api/v2/references/toptier_agencies/",
-  "retrieved_at_utc": "2026-12-12T05:54:42.844934+00:00",
+  "retrieved_at_utc": "2026-12-13T04:33:17.548053+00:00",
   "coverage": "USAspending top-tier agencies; not all federal entities",
   "count": 111,
   "agencies": [
@@ -1041,11 +1041,11 @@
         "congressional_justification_url": "https://www.permits.performance.gov/documentation/fpisc-fy-2022-budget-request",
         "active_fy": "2026",
         "active_fq": "4",
-        "outlay_amount": 0.0,
-        "obligated_amount": 0.0,
-        "budget_authority_amount": 0.0,
+        "outlay_amount": 32310198.27,
+        "obligated_amount": 62971797.15,
+        "budget_authority_amount": 267435546.87,
         "current_total_budget_authority_amount": 14142952299307.62,
-        "percentage_of_total_budget_authority": 0.0,
+        "percentage_of_total_budget_authority": 1.890945689487283e-05,
         "agency_slug": "federal-permitting-improvement-steering-council"
       }
     },
